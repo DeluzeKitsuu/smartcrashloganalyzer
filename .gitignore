@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+*.blueprint
+*.zip
+node_modules/
+package.json
+package-lock.json
+tsconfig.json
+global.d.ts

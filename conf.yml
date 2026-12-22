@@ -1,0 +1,37 @@
+info:
+  name: "Smart Crash & Log Analyzer"
+  identifier: "smartcrashloganalyzer"
+  description: "Automatic server crash log scanner with root-cause diagnosis and actionable fix suggestions directly in the console UI."
+  flags: ""
+  version: "1.0.0"
+  target: "beta-2026-08"
+  author: "DeluzeKitsuu"
+  icon: "icon.jpg"
+  website: "https://github.com/DeluzeKitsuu/smartcrashloganalyzer"
+
+admin:
+  view: "admin/view.blade.php"
+  controller: ""
+  css: ""
+  wrapper: ""
+
+dashboard:
+  css: ""
+  wrapper: ""
+  components: "components"
+
+data:
+  directory: "data"
+  public: ""
+  console: ""
+
+database:
+  migrations: "data/migrations"
+
+requests:
+  views: ""
+  app: ""
+  routers:
+    application: ""
+    client: "data/routes/client.php"
+    web: ""
