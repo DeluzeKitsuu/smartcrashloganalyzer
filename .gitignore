@@ -2,6 +2,7 @@
 Thumbs.db
 *.blueprint
 *.zip
+
 node_modules/
 package.json
 package-lock.json
